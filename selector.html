@@ -395,7 +395,7 @@
         // Load from localStorage (merge with defaults)
         try {
             var _saved = localStorage.getItem(STORAGE_KEY);
-            if (_saved) selections = Object.assign(selections, JSON.parse(_saved));
+            if (_saved) selections = Object.assign(selections, JSON.parse(_saved)); Object.keys(selections).forEach(function(k){ if (k.charAt(0) === "_" || !selections[k] || !selections[k].categories) delete selections[k]; });
         } catch(e) {}
 
         function saveSelections() {
@@ -897,7 +897,7 @@
     </script>
 
     <script src="visitas.js?v=2"></script>
-    <script src="js/selector-sb-inline.js?v=2"></script>
+    <script src="js/selector-sb-inline.js?v=20261207"></script>
     <script src="js/foro7-footer.js?v=2"></script>
 </body>
 </html>
